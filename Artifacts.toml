@@ -2,21 +2,21 @@
 arch = "x86_64"
 cxxstring_abi = "cxx11"
 debug = "false"
-git-tree-sha1 = "981c3a50d071a6e1364f17556e8472bc32a4365a"
+git-tree-sha1 = "29d1d2d51ca5be30cba74e118c7bfae62fe0dd1d"
 libc = "glibc"
 os = "linux"
 
     [[libigc.download]]
-    sha256 = "83ea851cc3222d7d23627b099ea4d4272f38b59f37aeb42f9d6dca45c0473425"
-    url = "https://github.com/JuliaBinaryWrappers/libigc_jll.jl/releases/download/libigc-v2.41.5+8/libigc.v2.41.5.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
+    sha256 = "2dbc81f503ce27311db408dedfa713b39ac8d5da3b0345d67b0833bcbb2e947f"
+    url = "https://github.com/JuliaBinaryWrappers/libigc_jll.jl/releases/download/libigc-v2.41.5+9/libigc.v2.41.5.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
 [[libigc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
 debug = "true"
-git-tree-sha1 = "a2b809b2780c4da6b89a4eddcef919471c49b9bf"
+git-tree-sha1 = "9d3d596912e950b76b7b225c64d4fded15c9b1b3"
 libc = "glibc"
 os = "linux"
 
     [[libigc.download]]
-    sha256 = "67885c6ff3fb14e97b8034ee18edfad23893b0a949ff54a3c8b383258a115725"
-    url = "https://github.com/JuliaBinaryWrappers/libigc_jll.jl/releases/download/libigc-v2.41.5+8/libigc.v2.41.5.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
+    sha256 = "d30aa4640212b0900d70557443ba698f921511f807b97a42236e9bd8ca1a9054"
+    url = "https://github.com/JuliaBinaryWrappers/libigc_jll.jl/releases/download/libigc-v2.41.5+9/libigc.v2.41.5.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
